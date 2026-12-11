@@ -1,0 +1,1 @@
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "d:\Trend_projects\Projects\Ai Agents Eval System\.venv\Scripts\Activate.ps1")
