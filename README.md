@@ -2,6 +2,8 @@
 
 A customer-support refund AI agent built with LangChain and LangGraph, evaluated using DeepEval across task completion, step efficiency, tool correctness, answer correctness, argument correctness, plan quality, and plan adherence.
 
+![AI Agents Eval System Architecture](assets/architecture.jpg)
+
 ## Project Structure
 
 ```text
